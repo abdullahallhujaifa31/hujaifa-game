@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+    text-align: center;
+}
+.hidden { display: none; }
+#mainMenu, #customPanel, #contactPanel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#gameCanvas {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+    background: #3b3b3b;
+}
+#cameraBtn { position: absolute; top: 10px; left: 10px; }
+a { color: #0f0; text-decoration: none; }
+a:hover { text-decoration: underline; }
