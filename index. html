@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUJAIFA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="mainMenu">
+        <h1>HUJAIFA</h1>
+        <button id="startBtn">Start Game</button>
+        <button id="customBtn">Car Customization</button>
+        <button id="contactBtn">Contact</button>
+    </div>
+    <div id="gameContainer" class="hidden">
+        <canvas id="gameCanvas"></canvas>
+        <button id="cameraBtn">Switch Camera</button>
+    </div>
+    <div id="customPanel" class="hidden">
+        <h2>Car Customization</h2>
+        <label>Choose Color:</label>
+        <input type="color" id="carColor" value="#ff0000"><br><br>
+        <label>Choose Type:</label>
+        <select id="carType">
+            <option value="car">Private Car</option>
+            <option value="bus">Bus</option>
+            <option value="truck">Truck</option>
+        </select><br><br>
+        <button id="applyBtn">Apply</button>
+        <button id="backCustomBtn">Back</button>
+    </div>
+    <div id="contactPanel" class="hidden">
+        <h2>Contact Developer</h2>
+        <p>Only contact developer: 
+            <a href="https://wa.me/01804143185" target="_blank">WhatsApp – 01804143185</a>
+        </p>
+        <p style="color: yellow;">*No other player can contact anyone. Only the developer can be contacted.*</p>
+        <button id="backContactBtn">Back</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
